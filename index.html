@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu site</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <img src="./yakuzalogo.png" alt="Yakuza Logo" id="yakuzalogo">
+        <nav>
+            <img src="./LikeADragon.png" alt="Like a Dragon" id="likeadragon">
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <article>
+                <button onclick="trocarMajima()">Goro Majima</button>
+            </article>
+
+            <article>
+                <button onclick="trocarKiryu()">Kiryu Kazuma</button>
+            </article>
+        </section>
+
+        <aside>
+            <img id="personagem" src="./MajimaBreaker.gif" alt="">
+        </aside>
+    </main>
+
+    <footer>
+        <h1>الله أكبر الله اكبر</h1>
+    </footer>
+
+    <script>
+        function trocarMajima() {
+            document.getElementById("personagem").src = "./MajimaBreaker.gif";
+        }
+
+        function trocarKiryu() {
+            document.getElementById("personagem").src = "./KiryuDragon.gif";
+        }
+    </script>
+
+</body>
+
+</html>
